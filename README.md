@@ -74,24 +74,27 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="1631" height="521" alt="image" src="https://github.com/user-attachments/assets/fea3f6dd-52b2-4b7d-819e-9c37efbd8666" />
+
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="1616" height="952" alt="image" src="https://github.com/user-attachments/assets/f080efb7-a493-41e2-b7ab-42134103a195" />
+
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="1623" height="685" alt="image" src="https://github.com/user-attachments/assets/3912ffa0-68d8-45ed-bf9c-c168bd53e60b" />
+
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="1624" height="891" alt="image" src="https://github.com/user-attachments/assets/59eba2ef-c5c8-49cf-830d-a5430f8d2599" />
+
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi muito interessante, e muito contagiante, me deixou com grandes expectativas para os próximos Bootcamps. Usei o ClaudeCode para o estudo e também essa parte foi legal porque tive utilizar os conhecimentos das aulas anteriores para programar e explicar que ele deveria extrair o arquivo da pasta e interpretar da maneira como o Agent funcionava. Enfim termino este desafio com a sensação de que realmenti aprendi novas habilidades e o como me comunicar de forma inteligente e desenvolver projetos com IA, também otimista com os próximos conhecimentosque estão por vir.
